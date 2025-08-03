@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+     <head>
+          <meta charset="UTF-8">
+          <mate name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Lens Craft</title>
+          <link rel="icon" href="images/icon.png">
+          <link rel="stylesheet" href="style.css">
+           <link rel="preconnect" href="https://fonts.googleapis.com">
+           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+           <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+              rel="stylesheet">
+         <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+          
+
+     </head>
+    <body>
+        <header class="header">
+            <nav>
+                <a href="home.html"><img src="images/logo.png" class="logo"></a>
+                <div class="nav-links">
+                    <ul>
+                        <li><a href="home.html">HOME</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </nav>
+            <div class="menu">
+                <img src="images/menu-regular-36.png "class="sideBaeicon">
+            </div>
+        <div class="sidebar">
+            <div class="info-sidebar">
+                <a href=""class="logo-x"></a>
+                <p>SERVICES</p>
+                <img src="images/x-regular-36.png"class="closeSidebar">
+            </div>
+            <hr>
+            <div class="sidebar-content">
+                <a href=""> <i class='bx bx-palette'></i> AI effects</a>
+                <a href=""><i class='bx bx-face'></i> AI Face Swap</a>
+                <a href=""><i class='bx bxs-paint'></i> AI Remove Object</a>
+                <a href=""><i class='bx bx-loader-circle'></i> AI Image Generator</a>
+                <a href=""><i class='bx bx-spa'></i> Photo collage Maker</a>
+                <a href=""><i class='bx bx-landscape'></i> AI Removes Backgrounds</a>
+            </div>
+        </div>
+        </header>
+        <script>
+            let sideBaeicon=document.querySelector('.sideBaeicon');
+            let slider=document.querySelector('.sidebar');
+            let closeSidebar=document.querySelector('.closeSidebar')
+            sideBaeicon.onclick=function(){
+                slider.classList.add('active');
+            }
+            closeSidebar.onclick=function(){
+                slider.classList.remove('active');
+            }
+        </script>
+            <div class="image-generator">
+                <div class="content-generator">
+                    <h1>AI Image Generator Tool</h1>
+                    <p>Convert text to images in seconds with our free AI image creator. Type a detailed description of what you want to see and watch your imagination transform into incredible AI images </p>
+                    <form class="generator-form">
+                        <input type="text" class="prompt-input" placeholder="describe what you want to see" required>
+                        <button type="submit" class="geneator-btn">Generator</button>
+                    </form>
+                </div>
+            </div>
+        <script>
+            const GenerateForm=document.querySelector(".generator-form");
+    
+        </script>
+        
+        <div class="image-gallery-bg">
+                <div class="image-gallery">
+                    <div class="img-card">
+                        <img src="images/img-1.jpg">
+                        <a href="" class="download-btn">
+                            <img src="images/down-arrow-alt-regular-24.png">
+                        </a>
+                    </div>
+                    <div class="img-card">
+                        <img src="images/img-2.jpg">
+                        <a href="" class="download-btn">
+                            <img src="images/down-arrow-alt-regular-24.png">
+                        </a>
+                    </div>
+                    <div class="img-card">
+                        <img src="images/img-3.jpg">
+                        <a href="" class="download-btn">
+                            <img src="images/down-arrow-alt-regular-24.png">
+                        </a>
+                    </div>
+                    <div class="img-card">
+                        <img src="images/img-4.jpg">
+                        <a href="" class="download-btn">
+                            <img src="images/down-arrow-alt-regular-24.png">
+                        </a>
+                    </div>
+                </div>
+            </div>
+    </body>
+</html>
